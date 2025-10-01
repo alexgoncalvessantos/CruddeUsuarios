@@ -1,5 +1,5 @@
 import java.util.Date;
-
+//
 public class Usuario extends pessoa{
     private String login;
     private String senha;
